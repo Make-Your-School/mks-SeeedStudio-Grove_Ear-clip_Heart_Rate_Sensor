@@ -45,7 +45,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Ear-clip_Heart_Rate_Sensor_minimal.ino");
+    Serial.println("Pulssensor-minimal.ino");
 
     pinMode(sensorPin, INPUT);
     // rufe impulsErkannt bei jedem Impuls (steigende Flanke) auf
