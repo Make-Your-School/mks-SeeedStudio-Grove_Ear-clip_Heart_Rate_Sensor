@@ -1,5 +1,6 @@
 // minimal Beispiel um mit dem Pulssensor den Puls zu messen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Ear-clip_Heart_Rate_Sensor
 
 // der Sensor gibt bei jedem Herzschlag einen Impuls aus.
 // Pin D2 kann auf dem Arduino einen Interrupt auslösen.
